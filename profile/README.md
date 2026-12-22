@@ -77,8 +77,8 @@ What each one does today, and where its edges are: [docs.kovati.dev](https://doc
 
 ## Open source
 
-- **28 of our 43 plugins are open source** under Apache-2.0, one repository each in this organisation.
-- **150 public releases** since August 2026, every one with checksums, on [`releases`](https://github.com/AutomationForgeHQ/releases).
+- **29 of our 46 plugins are open source** under Apache-2.0, one repository each in this organisation.
+- **175 public releases** since August 2026, every one with checksums, on [`releases`](https://github.com/AutomationForgeHQ/releases).
 - **Every tool works with agents.** Each one has a toolset that gives an agent the same operations a person has in the panel, built on Unreal's own Model Context Protocol support. The toolsets are open, including the ones for our paid tools.
 
 Paid tools are sold on [kovati.dev](https://kovati.dev) and delivered through the Hub. How each plugin ended up open or paid: [DISTRIBUTION.md](https://github.com/AutomationForgeHQ/automation-forge/blob/main/docs/DISTRIBUTION.md).
